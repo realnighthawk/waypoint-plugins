@@ -33,6 +33,11 @@ What a tool returns goes through Waypoint to your agent. Each device keeps its o
 - Remind me to call the bank on Monday at 10.
 - Start directions to the airport on my phone.
 
+## Privacy and support
+
+[Privacy](https://waypoint.nighthawklabs.org/privacy.html), [terms](https://waypoint.nighthawklabs.org/terms.html) and
+[support](https://waypoint.nighthawklabs.org/support.html).
+
 ## License
 
 Apache License 2.0.
