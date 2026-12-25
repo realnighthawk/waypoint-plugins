@@ -1,11 +1,11 @@
-# Waypoint
+# Nighthawk Waypoint
 
 Let your agent use the devices you own: your Mac, your iPhone, your server and your Raspberry Pi. You choose what is allowed on each device, and nothing
 is until you do.
 
 ## What is in it
 
-- **A connection** to Waypoint at `https://api.nighthawklabs.org/mcp`, or to one you run yourself, by the address you give when you install the plugin.
+- **A connection** to the hosted Waypoint at `https://api.nighthawklabs.org/mcp`.
 - **A skill** that tells the agent how to use your devices well: ask once, look before changing something, and never say that a thing was sent when it
   waits for your tap.
 
@@ -13,9 +13,8 @@ It runs no code on your computer: there are no hooks, scripts or packages in it.
 
 ## Before you start
 
-You need a Waypoint account ([ask for one](https://accounts.nighthawklabs.org/waitlist)) or a
-[Waypoint of your own](https://github.com/realnighthawk/waypoint#try-it), and a device in it: the [Mac app](https://waypoint.nighthawklabs.org), for
-example. Then sign in: in Claude Code, type `/mcp`. Your agent signs in through the browser, and the plugin keeps no password or token.
+You need a Waypoint account ([ask for one](https://accounts.nighthawklabs.org/waitlist)) and a device in it: the
+[Mac app](https://waypoint.nighthawklabs.org), for example. Then sign in: in Claude Code, type `/mcp`. Your agent signs in through the browser, and the plugin keeps no password or token.
 
 ## What it can do
 

@@ -1,5 +1,8 @@
 {
   "mcpServers": {
-    "waypoint": { "type": "http", "url": "${user_config.url}" }
+    "waypoint": {
+      "type": "http",
+      "url": "https://api.nighthawklabs.org/mcp"
+    }
   }
 }

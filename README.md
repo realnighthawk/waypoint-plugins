@@ -15,13 +15,14 @@ You need an account ([ask for one](https://accounts.nighthawklabs.org/waitlist))
 
 ```sh
 claude plugin marketplace add realnighthawk/waypoint-plugins
-claude plugin install waypoint@waypoint
+claude plugin install nighthawk-waypoint@waypoint
 ```
 
-Then start a new session, type `/mcp` and sign in. For a Waypoint of your own, install it with its address instead:
+Then start a new session, type `/mcp` and sign in. The plugin is for the hosted Waypoint. For one of your own, add its address and the skill instead:
 
 ```sh
-claude plugin install waypoint@waypoint --config url=http://localhost:8100/hub/mcp
+claude mcp add --scope user --transport http waypoint http://localhost:8100/hub/mcp
+npx skills add realnighthawk/waypoint-plugins --skill waypoint -g -a claude-code
 ```
 
 ### Agents that install Agent Plugins
