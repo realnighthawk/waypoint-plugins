@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "nighthawk-waypoint",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "description": "Use the devices you own: the tools on your Mac, your iPhone, your server and your Raspberry Pi, through one door. You choose what is allowed on each. Tools can read and change what you allow there.",
   "author": {
     "name": "Nighthawk Labs",
