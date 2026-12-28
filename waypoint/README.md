@@ -20,12 +20,13 @@ You need a Waypoint account ([ask for one](https://accounts.nighthawklabs.org/wa
 
 The tools are the ones you allow on your devices, so they differ from person to person. They can read things and change them:
 
-- **On a Mac:** calendar, reminders, notes, shortcuts, Chrome, and the apps you add.
+- **On a Mac:** calendar, reminders, notes, shortcuts, Chrome, and the apps you add; its camera, screen, microphone and speaker.
 - **On an iPhone:** places and travel times, location, calendar, reminders, contacts, alarms. Directions, messages, emails, calls and music are only
-  prepared, and you start them with a tap.
+  prepared, and you start them with a tap. While Waypoint is open, its cameras, microphone, speaker and screen.
 - **On a server or a Raspberry Pi:** the MCP servers you connect there.
 
-What a tool returns goes through Waypoint to your agent. Each device keeps its own log of every use, and has a switch that stops them all.
+What a tool returns goes through Waypoint to your agent. An agent that wants to keep watching, listening or reporting asks you first, on that device,
+and it shows there while it runs. Each device keeps its own log of every use, and has a switch that stops them all.
 
 ## Try it
 

@@ -47,7 +47,8 @@ npx -y mcp-remote https://api.nighthawklabs.org/mcp 3334 --client-metadata-url h
 ## What it can do
 
 Whatever you allow on your devices, and nothing before you do. Tools can read and change things there: your calendar, reminders, notes and Chrome, for
-example. On a phone, a message, an email or a call is only prepared, and you start it with a tap. Each device keeps a log of every use, and has a Stop.
+example, and a device's camera, screen, microphone and speaker. On a phone, a message, an email or a call is only prepared, and you start it with a tap.
+An agent that wants to keep watching, listening or reporting asks you first, on that device. Each device keeps a log of every use, and has a Stop.
 The plugin keeps no password or token of yours: your agent signs in through the browser.
 
 ## Layout
